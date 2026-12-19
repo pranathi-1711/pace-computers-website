@@ -1,5 +1,6 @@
 import React from 'react';
 import siteData from '../content/site.json';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function BrandMark({ light = false }) {
   const hasLogo = Boolean(siteData.logoImage && siteData.logoImage.trim());
@@ -8,7 +9,7 @@ export function BrandMark({ light = false }) {
     <span className={`brand ${light ? 'brand--light' : ''}`}>
       {hasLogo ? (
         <img
-          src={siteData.logoImage}
+          src={withBaseUrl(siteData.logoImage)}
           alt={`${siteData.displayName} logo`}
           className="brand__logo-img"
         />

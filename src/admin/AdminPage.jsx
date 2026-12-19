@@ -4,6 +4,7 @@ import { Lock, ArrowUpRight, FileJson, GitBranch, Terminal, Info } from 'lucide-
 import siteData from '../content/site.json';
 import { SeoHead } from '../components/SeoHead';
 import { PageHeader } from '../components/PageHeader';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function AdminPage() {
   return (
@@ -35,7 +36,7 @@ export function AdminPage() {
             </p>
 
             <div style={{ margin: '1.5rem 0' }}>
-              <a href="/admin/" className="btn btn--primary btn--lg">
+              <a href={withBaseUrl('/admin/')} className="btn btn--primary btn--lg">
                 Launch Decap CMS (/admin/)
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>

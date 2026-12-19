@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function Lightbox({ items, currentIndex, onClose, onNavigate }) {
   const item = items[currentIndex];
@@ -63,7 +64,7 @@ export function Lightbox({ items, currentIndex, onClose, onNavigate }) {
         )}
 
         <div className="lightbox__image-wrap">
-          <img src={item.image} alt={item.alt || item.title} />
+          <img src={withBaseUrl(item.image)} alt={item.alt || item.title} />
         </div>
 
         <div className="lightbox__caption">

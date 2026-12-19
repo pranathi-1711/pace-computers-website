@@ -14,7 +14,7 @@ import { AdminPage } from './admin/AdminPage';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <div className="app-shell">
         <a href="#main-content" className="skip-link">

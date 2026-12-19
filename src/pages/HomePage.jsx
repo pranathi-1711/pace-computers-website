@@ -20,6 +20,7 @@ import { SeoHead } from '../components/SeoHead';
 import { SectionHeading } from '../components/SectionHeading';
 import { CourseCard } from '../components/CourseCard';
 import { getGeneralWhatsAppUrl } from '../utils/whatsapp';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function HomePage() {
   const home = pagesData.home;
@@ -63,7 +64,7 @@ export function HomePage() {
 
           <div className="hero__media-frame">
             <img
-              src={siteData.heroImage}
+              src={withBaseUrl(siteData.heroImage)}
               alt={siteData.heroImageAlt}
               loading="eager"
             />
@@ -247,7 +248,7 @@ export function HomePage() {
           <div className="split__frame split__frame--contain">
             {classroomItem && (
               <img
-                src={classroomItem.image}
+                src={withBaseUrl(classroomItem.image)}
                 alt={classroomItem.alt || classroomItem.title}
                 loading="lazy"
               />

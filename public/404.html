@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PACE Computers</title>
+    <script>
+      // Single Page App redirect for GitHub Pages (preserves direct URLs & refreshes).
+      // On Netlify, _redirects / netlify.toml serve /index.html with HTTP 200 so this file is not used.
+      (function () {
+        var repoBase = '/pace-computers-website';
+        var l = window.location;
+        var pathSegmentsToKeep = l.pathname.indexOf(repoBase + '/') === 0 || l.pathname === repoBase ? 1 : 0;
+
+        l.replace(
+          l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') +
+            '/?/' +
+            l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+            (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

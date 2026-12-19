@@ -6,6 +6,7 @@ import { SeoHead } from '../components/SeoHead';
 import { PageHeader } from '../components/PageHeader';
 import { SectionHeading } from '../components/SectionHeading';
 import { Lightbox } from '../components/Lightbox';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function GalleryPage() {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -121,7 +122,7 @@ export function GalleryPage() {
                   onClick={() => setLightboxIndex(idx)}
                   aria-label={`Open ${item.title} in lightbox`}
                 >
-                  <img src={item.image} alt={item.alt || item.title} loading="lazy" />
+                  <img src={withBaseUrl(item.image)} alt={item.alt || item.title} loading="lazy" />
                   <span className="gallery-card__zoom" aria-hidden="true">
                     <Maximize2 size={16} />
                   </span>

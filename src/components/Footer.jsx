@@ -4,6 +4,7 @@ import { Phone, MapPin, Award, Monitor } from 'lucide-react';
 import siteData from '../content/site.json';
 import coursesData from '../content/courses.json';
 import { BrandMark } from './BrandMark';
+import { withBaseUrl } from '../utils/assetUrl';
 
 export function Footer() {
   const visibleCourses = (coursesData.courses || []).filter((c) => c.visible !== false);
@@ -73,7 +74,7 @@ export function Footer() {
           <span>
             © {year} {siteData.officialName} ({siteData.displayName}). Est. {siteData.established}.
           </span>
-          <a href="/admin/" className="footer-bottom__admin">
+          <a href={withBaseUrl('/admin/')} className="footer-bottom__admin">
             Admin CMS
           </a>
         </div>
