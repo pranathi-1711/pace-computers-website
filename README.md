@@ -1,6 +1,8 @@
 # PACE Computers — Official Institute Website
 
-Responsive, classic, production-ready website for **Pace Computer Institute (PACE Computers)**, Pithapuram, Andhra Pradesh (Established 2005).
+Responsive, classic, production-ready website for **Pace Computer Institute (PACE Computers)**, established in 2005.
+
+**Address:** Mangayammarao Peta, 4th Street, Chittodi Thota, Pithapuram, Andhra Pradesh 533450.
 
 Built with **React + Vite**, **React Router**, **Lucide React**, and **Decap CMS** (Git-backed, file-based content management — **no traditional database**, no Supabase/Firebase/PostgreSQL, and **no hardcoded passwords**).
 
@@ -66,21 +68,20 @@ Built with **React + Vite**, **React Router**, **Lucide React**, and **Decap CMS
 
 ---
 
-## Uploading the Original Logo & Institute Photographs
+## Integrated Institute Assets
 
-No logo or institute photographs were present in the project directory when the site was generated, so clean placeholder frames are currently in `public/images/uploads/` to prevent broken images or console errors.
+The original PACE Computers logo and institute photographs are already integrated in `public/images/uploads/`:
 
-To replace them with real assets:
+- `pace_logo.jpg` — Original institute logo displayed in the header and footer (configured via `logoImage` in `src/content/site.json`).
+- `pace_lab.jpeg` — Computer laboratory photograph used in the homepage hero and gallery (**Computer Laboratory**).
+- `pace_classroom.png` — Classroom and training space photograph used in the homepage facilities section and gallery (**Classroom & Training Space**).
+- `pace_area.jpeg` — Institute premises and entrance pathway photograph displayed in the gallery (**Institute Premises & Pathway**).
+- `pace_entrance.jpeg` — Preserved in `public/images/uploads/` (not duplicated in the gallery since it currently matches `pace_lab.jpeg`).
 
-### Option A — Via Decap CMS (`/admin/`)
-1. Open `/admin/` (locally with `npm run cms` or after deploying with Netlify Identity).
-2. **Logo:** Go to **Institute Settings → Contact Info, Branding & Forms → Institute Logo Image** and upload your original logo file. Leave blank to keep the `PC` monogram.
-3. **Hero Photo:** Upload your real institute photograph in **Hero Photograph**.
-4. **Gallery Photos:** Go to **Facilities & Gallery → Gallery Photographs**, replace each placeholder image, and turn off **Is Placeholder Image** to remove the upload notice banner automatically.
+### Adding or Updating Photos Later
 
-### Option B — Directly in Files
-1. Place images inside `public/images/uploads/` (e.g., `logo.png`, `lab-main.jpg`).
-2. Update the paths in `src/content/site.json` (`logoImage`, `heroImage`) and `src/content/gallery.json` (`items[].image`, set `"isPlaceholder": false`).
+- **Via Decap CMS (`/admin/`):** Upload new images under **Institute Settings → Contact Info, Branding & Forms** (logo/hero photo) or **Facilities & Gallery → Gallery Photographs**.
+- **Directly in Files:** Add image files inside `public/images/uploads/` and update `src/content/site.json` (`logoImage`, `heroImage`) or `src/content/gallery.json` (`items`).
 
 ---
 
@@ -144,9 +145,12 @@ Each course card generates a dedicated prefilled message, e.g.:
 
 ## Deployment Checklist
 
-- [ ] Replace placeholder images in `public/images/uploads/` with the original PACE logo and real institute photographs.
-- [ ] Run `npm run build` and verify zero errors.
+- [x] Original PACE logo (`pace_logo.jpg`) integrated into header and footer.
+- [x] Actual institute photographs integrated into the homepage and gallery (`pace_lab.jpeg`, `pace_classroom.png`, `pace_area.jpeg`; `pace_entrance.jpeg` preserved).
+- [x] Institute address verified: Mangayammarao Peta, 4th Street, Chittodi Thota, Pithapuram, Andhra Pradesh 533450.
+- [x] Run `npm run build` and verify zero errors.
 - [ ] Push to GitHub and deploy via Netlify (`netlify.toml` is preconfigured).
 - [ ] Enable Netlify Identity (Invite Only) and Git Gateway for `/admin/`.
 - [ ] Update `site_url` and `display_url` in `public/admin/config.yml`.
+- [ ] Optionally replace `pace_entrance.jpeg` with a distinct entrance photo and add it to `src/content/gallery.json` if desired.
 - [ ] Optionally add a Formspree endpoint in `src/content/site.json` for email enquiries.
