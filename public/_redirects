@@ -1,0 +1,7 @@
+# Serve Decap CMS directly at /admin and /admin/
+/admin/config.yml   /admin/config.yml   200
+/admin/             /admin/index.html   200
+/admin              /admin/index.html   200
+
+# SPA fallback for React Router
+/*                  /index.html         200

@@ -1,0 +1,36 @@
+{
+  "officialName": "Pace Computer Institute",
+  "displayName": "PACE Computers",
+  "tagline": "Learn Today. Build Tomorrow",
+  "established": "2005",
+  "founder": "V. V. R. Murthy",
+  "founderRole": "Founder & Instructor",
+  "address": {
+    "line1": "Mangayammarao Peta, 4th Street",
+    "line2": "Chittodi Thota",
+    "city": "Pithapuram",
+    "state": "Andhra Pradesh",
+    "postalCode": "533450",
+    "full": "Mangayammarao Peta, 4th Street, Chittodi Thota, Pithapuram, Andhra Pradesh 533450"
+  },
+  "phoneDisplay": "98488 62626",
+  "phoneRaw": "9848862626",
+  "whatsappNumber": "919848862626",
+  "trainingModes": "Online and Offline",
+  "facilities": "Computer laboratory",
+  "certification": "IIET certification for all courses",
+  "placementAssistance": "Not provided",
+  "batchTimings": "Contact for details.",
+  "feesNote": "Contact for details.",
+  "durationNote": "Contact for details.",
+  "logoImage": "/images/uploads/pace_logo.jpg",
+  "heroImage": "/images/uploads/pace_lab.jpeg",
+  "heroImageAlt": "PACE Computers computer laboratory with desktop workstations in Pithapuram",
+  "mapEmbedUrl": "https://maps.google.com/maps?q=Mangayammarao+Peta,+4th+Street,+Chittodi+Thota,+Pithapuram,+Andhra+Pradesh+533450&t=&z=16&ie=UTF8&iwloc=&output=embed",
+  "mapExternalUrl": "https://www.google.com/maps/search/?api=1&query=Mangayammarao+Peta,+4th+Street,+Chittodi+Thota,+Pithapuram,+Andhra+Pradesh+533450",
+  "contactForm": {
+    "provider": "formspree",
+    "endpoint": "",
+    "note": "Configure a Formspree endpoint in src/content/site.json (or via /admin → Institute Settings) to receive enquiries by email. Until configured, enquiries can be sent directly via WhatsApp."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "notice": "",
+  "items": [
+    {
+      "id": "lab-overview",
+      "title": "Computer Laboratory",
+      "category": "Computer Lab",
+      "caption": "Main computer laboratory at PACE Computers, Pithapuram, equipped with desktop workstations for practical training.",
+      "image": "/images/uploads/pace_lab.jpeg",
+      "alt": "PACE Computers computer laboratory with desktop computers and seating on both sides",
+      "isPlaceholder": false
+    },
+    {
+      "id": "classroom-session",
+      "title": "Classroom & Training Space",
+      "category": "Institute",
+      "caption": "Classroom seating area with ceiling-mounted projector for guided instruction and demonstrations.",
+      "image": "/images/uploads/pace_classroom.png",
+      "alt": "PACE Computers classroom seating area with ceiling-mounted projector and workstation",
+      "isPlaceholder": false
+    },
+    {
+      "id": "institute-entrance",
+      "title": "Institute Premises & Pathway",
+      "category": "Campus",
+      "caption": "Entrance pathway and gate leading to Pace Computer Institute at Mangayammarao Peta, 4th Street, Chittodi Thota, Pithapuram, Andhra Pradesh 533450.",
+      "image": "/images/uploads/pace_area.jpeg",
+      "alt": "PACE Computers entrance pathway, gate, and signboard at Mangayammarao Peta, Pithapuram",
+      "isPlaceholder": false
+    }
+  ]
+}

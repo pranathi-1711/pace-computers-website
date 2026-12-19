@@ -1,0 +1,108 @@
+{
+  "courses": [
+    {
+      "id": "c-language",
+      "title": "C Language",
+      "category": "Programming",
+      "icon": "Terminal",
+      "shortDescription": "Build a strong foundation in structured programming, logic building, data types, control flow, pointers, and functions using C.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": true,
+      "visible": true
+    },
+    {
+      "id": "java",
+      "title": "Java",
+      "category": "Programming",
+      "icon": "Coffee",
+      "shortDescription": "Learn core object-oriented programming principles, classes, inheritance, exception handling, and practical application development with Java.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": true,
+      "visible": true
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "category": "Programming",
+      "icon": "Code2",
+      "shortDescription": "Develop clear programming fluency in Python covering syntax, data structures, functions, file handling, and introductory problem solving.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": true,
+      "visible": true
+    },
+    {
+      "id": "sql",
+      "title": "SQL",
+      "category": "Data & Analytics",
+      "icon": "Database",
+      "shortDescription": "Master relational database concepts, table design, querying, filtering, joins, grouping, and practical data management using SQL.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": false,
+      "visible": true
+    },
+    {
+      "id": "dca",
+      "title": "DCA",
+      "category": "Diploma Programs",
+      "icon": "Monitor",
+      "shortDescription": "Diploma in Computer Applications designed for beginners and students seeking practical skills in computer fundamentals and office productivity.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": false,
+      "visible": true
+    },
+    {
+      "id": "pgdca",
+      "title": "PGDCA",
+      "category": "Diploma Programs",
+      "icon": "GraduationCap",
+      "shortDescription": "Post Graduate Diploma in Computer Applications offering structured coverage of core computing, software tools, and application concepts.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": false,
+      "visible": true
+    },
+    {
+      "id": "power-bi",
+      "title": "Power BI",
+      "category": "Data & Analytics",
+      "icon": "BarChart3",
+      "shortDescription": "Learn to connect, clean, model, and visualize data effectively by creating clear interactive business reports and dashboards.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": true,
+      "visible": true
+    },
+    {
+      "id": "tally",
+      "title": "Tally",
+      "category": "Accounting",
+      "icon": "Calculator",
+      "shortDescription": "Gain practical grounding in computerized accounting, voucher entries, ledger management, inventory handling, and financial reporting.",
+      "duration": "Contact for details.",
+      "fees": "Contact for details.",
+      "mode": "Online & Offline",
+      "certification": "IIET Certification",
+      "popular": false,
+      "visible": true
+    }
+  ]
+}

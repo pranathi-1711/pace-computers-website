@@ -1,0 +1,42 @@
+{
+  "home": {
+    "eyebrow": "Established 2005 · Pithapuram, Andhra Pradesh",
+    "heroHeading": "Structured Computer Education Grounded in Practice",
+    "heroSubheading": "Pace Computer Institute offers focused online and offline training across programming, diploma applications, data tools, and accounting — backed by IIET certification.",
+    "introHeading": "Dedicated to Clear, Practical Learning Since 2005",
+    "introBody": "Founded and led by V. V. R. Murthy in Pithapuram, PACE Computers provides disciplined, hands-on instruction designed to help learners build dependable computing skills without unnecessary clutter or inflated promises.",
+    "ctaHeading": "Begin Your Learning Journey with PACE Computers",
+    "ctaBody": "Reach out directly for batch timings, course duration, and fee details. Both online and offline training options are available."
+  },
+  "about": {
+    "heading": "About Pace Computer Institute",
+    "subheading": "Serving students and learners in Pithapuram with consistent, practical computer education since 2005.",
+    "historyTitle": "Our History",
+    "historyParagraphs": [
+      "Pace Computer Institute, known widely as PACE Computers, was established in 2005 in Pithapuram, Andhra Pradesh.",
+      "Located in Mangayammarao Peta, Chittodi Thota, the institute was founded to give learners direct access to foundational and applied computer education in a calm, focused setting.",
+      "Across programming languages, diploma programs, data analytics tools, and accounting software, every course is structured around steady conceptual clarity and practical lab work."
+    ],
+    "founderBio": "V. V. R. Murthy is the Founder and Instructor of Pace Computer Institute. Since establishing the institute in 2005, he has guided learners through programming fundamentals, application diplomas, and practical software skills through both offline classroom sessions and online instruction.",
+    "approachTitle": "Training Approach",
+    "approachPoints": [
+      {
+        "title": "Concept-First Instruction",
+        "description": "Lessons progress logically from fundamentals to practical exercises so learners understand the reasoning behind every tool and program."
+      },
+      {
+        "title": "Online & Offline Flexibility",
+        "description": "Training is offered both in person at our Pithapuram premises and through online sessions, allowing learners to choose the mode that suits their schedule."
+      },
+      {
+        "title": "Laboratory Practice",
+        "description": "Offline learners practice inside our dedicated computer laboratory, reinforcing concepts directly at the system."
+      },
+      {
+        "title": "IIET Certification",
+        "description": "IIET certification is provided for all courses offered at Pace Computer Institute."
+      }
+    ],
+    "honestyNote": "Important Information: Batch timings, fees, and course durations are shared directly on enquiry. Please note that placement assistance is not provided."
+  }
+}

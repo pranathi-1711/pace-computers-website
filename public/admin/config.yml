@@ -1,0 +1,194 @@
+# =============================================================================
+# Decap CMS Configuration — PACE Computers
+# File-based, Git-backed Content Management (No traditional database required)
+# =============================================================================
+
+# Production Backend: Netlify Git Gateway + Netlify Identity
+# Provides secure user/password & OAuth login WITHOUT hardcoding any password
+# in frontend code. Every save creates a real Git commit and triggers a rebuild.
+backend:
+  name: git-gateway
+  branch: main
+
+# Local Development Backend:
+# Run `npm run cms` alongside `npm run dev` to edit local JSON files directly
+# inside src/content/ and upload images into public/images/uploads/.
+local_backend: true
+
+# Publish mode: simple (saves publish directly to the configured branch)
+publish_mode: simple
+
+# Media storage inside the repository
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+site_url: "https://pace-computers.example"
+display_url: "https://pace-computers.example"
+
+# Collections mapped directly to JSON content files imported by React
+collections:
+  - name: "courses_collection"
+    label: "Courses"
+    files:
+      - name: "courses"
+        label: "Manage Courses (Add, Edit, Hide, Delete, Reorder)"
+        file: "src/content/courses.json"
+        fields:
+          - name: "courses"
+            label: "Courses List"
+            label_singular: "Course"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.category}}) — Visible: {{fields.visible}}"
+            allow_add: true
+            allow_delete: true
+            collapsed: true
+            hint: "Drag and drop items to reorder courses on the website. Toggle 'Visible on Website' to hide or unhide a course without deleting it."
+            fields:
+              - { label: "Course ID (URL slug, e.g. python)", name: "id", widget: "string", pattern: ['^[a-z0-9-]+$', "Use lowercase letters, numbers, and hyphens only"] }
+              - { label: "Course Title", name: "title", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Programming", "Diploma Programs", "Data & Analytics", "Accounting", "Other"]
+                default: "Programming"
+              - label: "Icon"
+                name: "icon"
+                widget: "select"
+                options:
+                  - "Terminal"
+                  - "Coffee"
+                  - "Code2"
+                  - "Database"
+                  - "Monitor"
+                  - "GraduationCap"
+                  - "BarChart3"
+                  - "Calculator"
+                  - "BookOpen"
+                  - "Laptop"
+                  - "Award"
+                  - "Layers"
+                  - "Cpu"
+                  - "FileSpreadsheet"
+                default: "BookOpen"
+              - { label: "Short Description", name: "shortDescription", widget: "text" }
+              - { label: "Duration", name: "duration", widget: "string", default: "Contact for details." }
+              - { label: "Fees", name: "fees", widget: "string", default: "Contact for details." }
+              - label: "Training Mode"
+                name: "mode"
+                widget: "select"
+                options: ["Online & Offline", "Offline Only", "Online Only"]
+                default: "Online & Offline"
+              - { label: "Certification Label", name: "certification", widget: "string", default: "IIET Certification" }
+              - { label: "Feature on Homepage (Popular)", name: "popular", widget: "boolean", default: false }
+              - { label: "Visible on Website", name: "visible", widget: "boolean", default: true }
+
+  - name: "gallery_collection"
+    label: "Facilities & Gallery"
+    files:
+      - name: "gallery"
+        label: "Gallery Photographs"
+        file: "src/content/gallery.json"
+        fields:
+          - { label: "Gallery Notice (shown while placeholders exist)", name: "notice", widget: "text", required: false }
+          - name: "items"
+            label: "Photographs"
+            label_singular: "Photograph"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.category}})"
+            allow_add: true
+            allow_delete: true
+            collapsed: true
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Computer Lab", "Institute", "Campus", "Events", "Other"]
+                default: "Computer Lab"
+              - { label: "Caption", name: "caption", widget: "text", required: false }
+              - { label: "Photograph", name: "image", widget: "image" }
+              - { label: "Alt Text (accessibility)", name: "alt", widget: "string" }
+              - { label: "Is Placeholder Image", name: "isPlaceholder", widget: "boolean", default: false }
+
+  - name: "settings_collection"
+    label: "Institute Settings"
+    files:
+      - name: "site"
+        label: "Contact Info, Branding & Forms"
+        file: "src/content/site.json"
+        fields:
+          - { label: "Official Name", name: "officialName", widget: "string" }
+          - { label: "Display Name", name: "displayName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Established Year", name: "established", widget: "string" }
+          - { label: "Founder / Instructor", name: "founder", widget: "string" }
+          - { label: "Founder Role", name: "founderRole", widget: "string" }
+          - label: "Address"
+            name: "address"
+            widget: "object"
+            fields:
+              - { label: "Line 1", name: "line1", widget: "string" }
+              - { label: "Line 2", name: "line2", widget: "string" }
+              - { label: "City", name: "city", widget: "string" }
+              - { label: "State", name: "state", widget: "string" }
+              - { label: "Postal Code", name: "postalCode", widget: "string" }
+              - { label: "Full Formatted Address", name: "full", widget: "string" }
+          - { label: "Phone (Display)", name: "phoneDisplay", widget: "string" }
+          - { label: "Phone (Digits Only)", name: "phoneRaw", widget: "string" }
+          - { label: "WhatsApp Number (with country code, e.g. 919848862626)", name: "whatsappNumber", widget: "string" }
+          - { label: "Training Modes", name: "trainingModes", widget: "string" }
+          - { label: "Facilities Summary", name: "facilities", widget: "string" }
+          - { label: "Certification", name: "certification", widget: "string" }
+          - { label: "Placement Assistance", name: "placementAssistance", widget: "string" }
+          - { label: "Batch Timings Note", name: "batchTimings", widget: "string" }
+          - { label: "Fees Note", name: "feesNote", widget: "string" }
+          - { label: "Duration Note", name: "durationNote", widget: "string" }
+          - { label: "Institute Logo Image (optional; blank uses PC monogram)", name: "logoImage", widget: "image", required: false }
+          - { label: "Hero Photograph", name: "heroImage", widget: "image" }
+          - { label: "Hero Photograph Alt Text", name: "heroImageAlt", widget: "string" }
+          - { label: "Google Maps Embed URL", name: "mapEmbedUrl", widget: "string" }
+          - { label: "Google Maps External URL", name: "mapExternalUrl", widget: "string" }
+          - label: "Contact Form Service"
+            name: "contactForm"
+            widget: "object"
+            fields:
+              - { label: "Provider", name: "provider", widget: "string", default: "formspree" }
+              - { label: "Form Endpoint URL (e.g. https://formspree.io/f/xxxx)", name: "endpoint", widget: "string", required: false }
+              - { label: "Configuration Note", name: "note", widget: "text", required: false }
+
+      - name: "pages"
+        label: "Home & About Page Content"
+        file: "src/content/pages.json"
+        fields:
+          - label: "Home Page"
+            name: "home"
+            widget: "object"
+            fields:
+              - { label: "Hero Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Hero Heading", name: "heroHeading", widget: "string" }
+              - { label: "Hero Subheading", name: "heroSubheading", widget: "text" }
+              - { label: "Intro Heading", name: "introHeading", widget: "string" }
+              - { label: "Intro Paragraph", name: "introBody", widget: "text" }
+              - { label: "CTA Heading", name: "ctaHeading", widget: "string" }
+              - { label: "CTA Subtext", name: "ctaBody", widget: "text" }
+          - label: "About Page"
+            name: "about"
+            widget: "object"
+            fields:
+              - { label: "Page Heading", name: "heading", widget: "string" }
+              - { label: "Page Subheading", name: "subheading", widget: "text" }
+              - { label: "History Section Title", name: "historyTitle", widget: "string" }
+              - label: "History Paragraphs"
+                name: "historyParagraphs"
+                widget: "list"
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+              - { label: "Founder Biography", name: "founderBio", widget: "text" }
+              - { label: "Training Approach Title", name: "approachTitle", widget: "string" }
+              - label: "Approach Points"
+                name: "approachPoints"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+              - { label: "Honesty / Disclaimer Note", name: "honestyNote", widget: "text" }

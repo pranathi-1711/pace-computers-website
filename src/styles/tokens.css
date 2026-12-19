@@ -1,0 +1,79 @@
+/* ==========================================================================
+   PACE Computers Design System — Tokens
+   Style: Classic, Decent, Professional
+   Palette strictly follows institute guidelines.
+   ========================================================================== */
+
+:root {
+  /* Primary Brand Palette */
+  --color-forest: #263C35;
+  --color-forest-deep: #1C2E28;
+  --color-forest-soft: #314B42;
+  --color-ivory: #F7F6F2;
+  --color-ivory-muted: #EFECE4;
+  --color-gold: #B99A68;
+  --color-gold-dark: #9B7E4F;
+  --color-gold-tint: #F4EFE6;
+  --color-white: #FFFFFF;
+  --color-text: #303630;
+  --color-text-muted: #565F56;
+  --color-border: #DDD8CC;
+  --color-border-strong: #C9C2B3;
+
+  /* Feedback Colours (muted, classic) */
+  --color-success-bg: #EDF3EF;
+  --color-success-border: #7A9A84;
+  --color-success-text: #22412D;
+  --color-error-bg: #F9EFEF;
+  --color-error-border: #B87A7A;
+  --color-error-text: #6B2626;
+  --color-notice-bg: #F4EFE6;
+  --color-notice-border: #B99A68;
+  --color-notice-text: #4B3D24;
+
+  /* Typography */
+  --font-serif: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: clamp(1.75rem, 3vw, 2.25rem);
+  --text-4xl: clamp(2.15rem, 4vw, 2.95rem);
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --container-narrow: 820px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Borders & Shadows */
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --shadow-xs: 0 1px 2px rgba(38, 60, 53, 0.04);
+  --shadow-sm: 0 4px 12px rgba(38, 60, 53, 0.06);
+  --shadow-md: 0 12px 28px rgba(38, 60, 53, 0.09);
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms ease;
+
+  /* Header Height */
+  --header-height: 78px;
+}
