@@ -78,12 +78,12 @@
 }
 
 .brand__logo-img {
-  height: 50px;
+  height: 56px;
   width: auto;
-  max-width: 112px;
+  max-width: 130px;
   object-fit: contain;
-  background-color: var(--color-white);
-  padding: 2px;
+  background-color: #FAFAF8;
+  padding: 2px 3px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border);
   flex-shrink: 0;

@@ -7,7 +7,6 @@ import {
   Laptop,
   ArrowRight,
   Phone,
-  MessageCircle,
   BookOpen,
   UserCheck,
   CheckCircle2,
@@ -19,7 +18,6 @@ import galleryData from '../content/gallery.json';
 import { SeoHead } from '../components/SeoHead';
 import { SectionHeading } from '../components/SectionHeading';
 import { CourseCard } from '../components/CourseCard';
-import { getGeneralWhatsAppUrl } from '../utils/whatsapp';
 import { withBaseUrl } from '../utils/assetUrl';
 
 export function HomePage() {
@@ -27,9 +25,12 @@ export function HomePage() {
   const visibleCourses = (coursesData.courses || []).filter((c) => c.visible !== false);
   const popularCourses = visibleCourses.filter((c) => c.popular);
   const featuredCourses = popularCourses.length >= 4 ? popularCourses.slice(0, 4) : visibleCourses.slice(0, 4);
+  const labItem =
+    (galleryData.items || []).find((item) => item.id === 'lab-overview') ||
+    galleryData.items?.[0];
   const classroomItem =
     (galleryData.items || []).find((item) => item.id === 'classroom-session') ||
-    galleryData.items?.[0];
+    galleryData.items?.[1];
 
   return (
     <>
@@ -38,39 +39,50 @@ export function HomePage() {
         description={`${siteData.officialName}, established in ${siteData.established} in Pithapuram, Andhra Pradesh. Practical online and offline training with IIET certification in C Language, Java, Python, SQL, DCA, PGDCA, Power BI, and Tally.`}
       />
 
-      {/* Hero Section */}
+      {/* Hero Section — Centered Logo Showcase */}
       <section className="hero">
-        <div className="container hero__grid">
-          <div>
-            <div className="hero__eyebrow">{home.eyebrow}</div>
-            <h1 className="hero__title">{home.heroHeading}</h1>
-            <p className="hero__subtitle">{home.heroSubheading}</p>
+        <div className="container">
+          <div className="hero__inner">
+            <div className="hero__logo-pedestal">
+              <img
+                src={withBaseUrl(siteData.logoImage)}
+                alt={`${siteData.officialName} original logo`}
+                className="hero__logo-img"
+                loading="eager"
+              />
+            </div>
+
+            <div className="hero__identity">
+              <p className="hero__brand-name">{siteData.displayName}</p>
+              <p className="hero__official-meta">
+                <span>{siteData.officialName}</span>
+                <span className="hero__meta-sep" aria-hidden="true">·</span>
+                <span>Established {siteData.established}</span>
+              </p>
+            </div>
+
+            <span className="gold-rule gold-rule--center hero__rule" aria-hidden="true" />
+
+            <h1 className="hero__title">{siteData.tagline}.</h1>
+
+            <p className="hero__subtitle">
+              Practical computer education and professional computer training — building strong
+              foundations in programming, diploma applications, data tools, and accounting.
+            </p>
+
+            <div className="hero__mode-badge">
+              <Monitor size={16} aria-hidden="true" />
+              <span>{siteData.trainingModes} Training Available</span>
+            </div>
+
             <div className="hero__actions">
               <Link to="/courses" className="btn btn--gold btn--lg">
                 Explore Courses
                 <ArrowRight size={18} aria-hidden="true" />
               </Link>
-              <a
-                href={getGeneralWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn--outline-light btn--lg"
-              >
-                <MessageCircle size={18} aria-hidden="true" />
-                WhatsApp Enquiry
-              </a>
-            </div>
-          </div>
-
-          <div className="hero__media-frame">
-            <img
-              src={withBaseUrl(siteData.heroImage)}
-              alt={siteData.heroImageAlt}
-              loading="eager"
-            />
-            <div className="hero__media-caption">
-              <span>{siteData.officialName}</span>
-              <span>Est. {siteData.established}</span>
+              <Link to="/contact" className="btn btn--outline-light btn--lg">
+                Contact Us
+              </Link>
             </div>
           </div>
         </div>
@@ -245,13 +257,26 @@ export function HomePage() {
       {/* Computer Laboratory & Certification Highlight */}
       <section className="section section--white">
         <div className="container split">
-          <div className="split__frame split__frame--contain">
+          <div className="split__media-pair">
+            {labItem && (
+              <figure className="split__frame split__frame--compact" style={{ margin: 0 }}>
+                <img
+                  src={withBaseUrl(labItem.image)}
+                  alt={labItem.alt || labItem.title}
+                  loading="lazy"
+                />
+                <figcaption className="split__caption">Computer Laboratory</figcaption>
+              </figure>
+            )}
             {classroomItem && (
-              <img
-                src={withBaseUrl(classroomItem.image)}
-                alt={classroomItem.alt || classroomItem.title}
-                loading="lazy"
-              />
+              <figure className="split__frame split__frame--contain split__frame--compact" style={{ margin: 0 }}>
+                <img
+                  src={withBaseUrl(classroomItem.image)}
+                  alt={classroomItem.alt || classroomItem.title}
+                  loading="lazy"
+                />
+                <figcaption className="split__caption">Classroom &amp; Training Space</figcaption>
+              </figure>
             )}
           </div>
 
