@@ -80,12 +80,13 @@
 }
 
 .brand__logo-img {
-  height: 50px;
-  width: auto;
-  max-width: 100px;
-  object-fit: contain;
-  background-color: #FFFFFF;
-  padding: 2px 3px;
+  display: block;
+  width: 85px;
+  height: 36px;
+  max-width: none;
+  object-fit: fill;
+  background-color: transparent;
+  padding: 0;
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border);
   flex-shrink: 0;
@@ -93,30 +94,31 @@
 
 @media (min-width: 640px) {
   .brand__logo-img {
-    height: 58px;
-    max-width: 120px;
+    width: 98px;
+    height: 41px;
   }
 }
 
 @media (min-width: 960px) {
   .brand__logo-img {
-    height: 62px;
-    max-width: 135px;
+    width: 104px;
+    height: 44px;
   }
 }
 
 .brand--light .brand__logo-img {
-  height: 62px;
-  max-width: 128px;
-  padding: 4px 6px;
-  border-color: rgba(185, 154, 104, 0.6);
+  width: 104px;
+  height: 44px;
+  padding: 0;
+  background-color: transparent;
+  border-color: rgba(185, 154, 104, 0.65);
   box-shadow: var(--shadow-xs);
 }
 
 @media (min-width: 640px) {
   .brand--light .brand__logo-img {
-    height: 70px;
-    max-width: 148px;
+    width: 120px;
+    height: 50px;
   }
 }
 
